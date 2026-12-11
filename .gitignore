@@ -1,0 +1,4 @@
+# per-user paths, written on first run
+patch_config.json
+__pycache__/
+*.pyc
