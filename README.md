@@ -1,4 +1,4 @@
-Archiving the repo. More complete fix can be found there: https://github.com/lazytracker/crimson-collection-207-fix
+This is only a partial fix. Go there to fix all issues: https://github.com/lazytracker/crimson-collection-207-fix
 
 # Crimson Collection 1.3.10 patch for Crimson Desert 2.07.x
 
